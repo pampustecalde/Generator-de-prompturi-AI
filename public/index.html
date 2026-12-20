@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="eng">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+  <title>AI Prompt Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>AI PROMPT GENERATOR</h1>
+
+  <p>Insert your request:</p>
+
+  <textarea 
+  id= "cerinta"
+  placeholder="Ex: Explain vectors in linear algebra"
+  rows= "5"></textarea>
+    </textarea>
+
+  <p>Select AI's role:</p>
+
+  <select id="rol">
+    <option value="profesor">Professor</option>
+    <option value="programator">Programmer</option>
+    <option value="cercetator">Researcher</option>
+    <option value="scriitor">Writer</option>
+    
+  </select>
+
+<p>Pick the level of detail:</p>
+
+<select id="detaliu">
+  <option value="scurt">Short</option>
+  <option value="mediu">Medium</option>
+  <option value="detaliat">Detailed</option>
+</select>
+
+<p>Pick the type of answer:</p>
+
+<select id="format">
+  <option value="text">Structured text</option>
+  <option value="lista">Bulletpoint list</option>
+  <option value="tabel">Table</option>
+</select>
+
+
+  <p></p>
+  
+  <button id="optimizeaza" type="button">
+  Optimizează cu AI
+</button>
+<h2>Generated prompt:</h2>
+<div class="result-header">
+  <span class="result-title">Prompt generat</span>
+  <button type="button" id="copiaza" class="btn-copy" disabled>
+    Copiază promptul
+  </button>
+</div>
+
+    <div id="rezultat"></div>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
